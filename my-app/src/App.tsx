@@ -12,7 +12,7 @@ function Home() {
     <main>
       <header className="hero-section">
         <p className="eyebrow">React Web Page</p>
-        <h1>Welcome to Your Simple React Page</h1>
+        <h1>Welcome to Your Keerthivasan Page</h1>
         <p className="hero-copy">
           A clean, responsive home page built with Vite + React Router. Use
           <code>/home</code> and <code>/about</code> in the browser URL.
