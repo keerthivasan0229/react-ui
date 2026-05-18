@@ -4,6 +4,7 @@
   flex-direction: column;
   gap: 32px;
   padding: 40px 32px;
+  background: linear-gradient(180deg, rgba(255, 255, 255, 0.95), rgba(246, 240, 255, 0.95));
 }
 
 .top-nav {
@@ -21,7 +22,12 @@
   color: var(--text-h);
   text-decoration: none;
   font-weight: 600;
-  transition: background-color 0.2s ease;
+  transition: transform 0.2s ease, background-color 0.2s ease, color 0.2s ease;
+}
+
+.nav-link:hover,
+.nav-link:focus-visible {
+  transform: translateY(-1px);
 }
 
 .nav-link.active {
@@ -35,6 +41,11 @@
   text-align: center;
   display: grid;
   gap: 20px;
+  padding: 48px 32px;
+  border-radius: 32px;
+  background: rgba(255, 255, 255, 0.92);
+  border: 1px solid rgba(170, 59, 255, 0.12);
+  box-shadow: var(--shadow);
 }
 
 .eyebrow {
@@ -97,6 +108,34 @@
 
 .feature-card h2 {
   margin-top: 0;
+}
+
+.stats-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 18px;
+  max-width: 1100px;
+  margin-inline: auto;
+}
+
+.stat-card {
+  border-radius: 24px;
+  background: rgba(255, 255, 255, 0.9);
+  padding: 28px;
+  border: 1px solid rgba(170, 59, 255, 0.12);
+  text-align: center;
+}
+
+.stat-card span {
+  display: block;
+  font-size: 2rem;
+  font-weight: 700;
+  margin-bottom: 10px;
+}
+
+.stat-card p {
+  margin: 0;
+  color: var(--text);
 }
 
 .about-section {
@@ -163,14 +202,48 @@
   line-height: 1.7;
 }
 
+.services-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 20px;
+}
+
+.contact-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 20px;
+}
+
+.contact-card {
+  border-radius: 24px;
+  background: rgba(255, 255, 255, 0.92);
+  padding: 28px;
+  border: 1px solid rgba(170, 59, 255, 0.12);
+}
+
+.contact-card h2 {
+  margin-top: 0;
+}
+
 .footer {
   text-align: center;
   color: var(--text);
 }
 
+.page-section ul {
+  padding-left: 1.35rem;
+}
+
+.page-section ul li {
+  margin: 0.75rem 0;
+}
+
 @media (max-width: 900px) {
   .features-grid,
-  .about-section {
+  .about-section,
+  .stats-grid,
+  .services-grid,
+  .contact-grid {
     grid-template-columns: 1fr;
   }
 }
